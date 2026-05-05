@@ -1,8 +1,8 @@
-# ¡Hola! Soy Ezequiel Ibarra 👋
+# ¡Hola! Soy Ezequiel Ibarra 
 
 Analista de Sistemas y desarrollador enfocado en crear experiencias digitales inmersivas y escalables.
 
-## 🚀 Proyecto Destacado: Lab2026
+##  Proyecto Destacado: Lab2026
 Este es un entorno interactivo desarrollado para explorar nuevas fronteras en la web.
 - **Demo en vivo:** [lab2026.vercel.app](https://lab2026.vercel.app/)
 - **Tecnologías:** Next.js, Three.js, NestJS.
